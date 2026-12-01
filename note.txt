@@ -2,3 +2,4 @@ chat备注：
 chat1推送异环更新
 chat2推送热修
 chat3推送鸣潮更新
+chat4推送测服开服

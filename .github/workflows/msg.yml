@@ -27,17 +27,21 @@ jobs:
         nup: ${{ secrets.chat1 }}
         fix: ${{ secrets.chat2 }}
         wup: ${{ secrets.chat3 }}
+        chat: ${{ secrets.chat4 }}
         ntepy: ${{ secrets.nteup }}
         fixpy: ${{ secrets.wwfix }}
         wwpy: ${{ secrets.wwup }}
         workflow: ${{ secrets.update }}
+        serv: ${{ secrets.serv }}
       run: |
         echo "$ntepy" > nteup.py
         echo "$fixpy" > wwfix.py
         echo "$wwpy" > wwup.py
+        echo "$serv" > serv.py
         python nteup.py
         python wwfix.py
         python wwup.py
+        python serv.py
 
     - name: update db
       run: |
