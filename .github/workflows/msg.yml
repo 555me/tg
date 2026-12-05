@@ -51,6 +51,7 @@ jobs:
           echo "No changes"
         else
           git add fixver.db
+          git add resut
           git commit -m "update db"
           git push
         fi
