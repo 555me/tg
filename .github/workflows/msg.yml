@@ -47,11 +47,10 @@ jobs:
       run: |
         git config --local user.email "cyyTg@github.com"
         git config --local user.name "cyyTg"
-        if git diff-index --quiet HEAD -- fixver.db; then
+        if git diff-index --quiet HEAD -- fixver.db resut; then
           echo "No changes"
         else
-          git add fixver.db
-          git add resut
+          git add fixver.db resut
           git commit -m "update db"
           git push
         fi
