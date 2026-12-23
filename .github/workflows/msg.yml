@@ -40,7 +40,7 @@ jobs:
         echo "$fixpy" > wwfix.py
         echo "$wwpy" > wwup.py
         echo "$serv" > serv.py
-        scho "$bnbfix" > bnbfix.py
+        echo "$bnbfix" > bnbfix.py
         python nteup.py
         python wwfix.py
         python wwup.py
